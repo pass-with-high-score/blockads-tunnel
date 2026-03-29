@@ -1,0 +1,14 @@
+apply plugin: 'maven-publish'
+
+group = 'com.github.pass-with-high-score'
+version = '1.0.0'
+
+publishing {
+    publications {
+        maven(MavenPublication) {
+            artifact("blockads-tunnel.aar") {
+                extension 'aar'
+            }
+        }
+    }
+}
